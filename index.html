@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>实验9 表单分组页面</title>
+    <style>
+        body {
+            width: 750px;
+            margin: 20px auto;
+            font-family: "微软雅黑";
+        }
+        h2 {
+            text-align: center;
+        }
+        fieldset {
+            margin: 15px 0;
+            padding: 15px;
+            border: 1px solid #666;
+            border-radius: 6px;
+        }
+        legend {
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .item {
+            margin: 12px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        img {
+            width: 80px;
+            height: 60px;
+            border: 1px solid #ccc;
+        }
+        input, select, textarea {
+            padding: 4px;
+        }
+        .btn-box {
+            text-align: center;
+            margin-top: 20px;
+        }
+        button {
+            padding: 6px 20px;
+            margin: 0 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h2>信息提交表单</h2>
+    <form action="" method="get">
+        <!-- 第一组：个人信息 -->
+        <fieldset>
+            <legend>个人信息</legend>
+            <div class="item">
+                <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='60'%3E%3Crect width='80' height='60' fill='%23e1f5fe'/%3E%3Ctext x='40' y='35' text-anchor='middle' font-size='14' fill='%2301579b'%3E头像%3C/text%3E%3C/svg%3E" alt="头像">
+                <label>姓名：</label>
+                <input type="text" name="username">
+            </div>
+            <div class="item">
+                <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='60'%3E%3Crect width='80' height='60' fill='%23f3e5f5'/%3E%3Ctext x='40' y='35' text-anchor='middle' font-size='14' fill='%234a148c'%3E性别%3C/text%3E%3C/svg%3E" alt="性别">
+                <label>性别：</label>
+                <input type="radio" name="sex" value="男" checked>男
+                <input type="radio" name="sex" value="女">女
+            </div>
+            <div class="item">
+                <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='60'%3E%3Crect width='80' height='60' fill='%23fff3e0'/%3E%3Ctext x='40' y='35' text-anchor='middle' font-size='14' fill='%23e65100'%3E手机号%3C/text%3E%3C/svg%3E" alt="手机号">
+                <label>联系电话：</label>
+                <input type="tel" name="tel">
+            </div>
+        </fieldset>
+
+        <!-- 第二组：兴趣爱好 -->
+        <fieldset>
+            <legend>兴趣爱好</legend>
+            <div class="item">
+                <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='60'%3E%3Crect width='80' height='60' fill='%23e8f5e9'/%3E%3Ctext x='40' y='35' text-anchor='middle' font-size='14' fill='%232e7d32'%3E爱好%3C/text%3E%3C/svg%3E" alt="爱好">
+                <label>选择爱好：</label>
+                <input type="checkbox" name="hobby" value="阅读">阅读
+                <input type="checkbox" name="hobby" value="运动">运动
+                <input type="checkbox" name="hobby" value="音乐">音乐
+                <input type="checkbox" name="hobby" value="绘画">绘画
+            </div>
+            <div class="item">
+                <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='60'%3E%3Crect width='80' height='60' fill='%23fce4ec'/%3E%3Ctext x='40' y='35' text-anchor='middle' font-size='14' fill='%23880e4f'%3E职业%3C/text%3E%3C/svg%3E" alt="职业">
+                <label>职业选择：</label>
+                <select name="job">
+                    <option value="">请选择</option>
+                    <option value="职员">公司职员</option>
+                    <option value="教师">教师</option>
+                    <option value="自由职业">自由职业</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <!-- 第三组：个人简介 -->
+        <fieldset>
+            <legend>个人简介</legend>
+            <div class="item">
+                <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='60'%3E%3Crect width='80' height='60' fill='%23f1f8e9'/%3E%3Ctext x='40' y='35' text-anchor='middle' font-size='14' fill='%23558b2f'%3E简介%3C/text%3E%3C/svg%3E" alt="简介">
+                <label>自我描述：</label>
+                <textarea name="intro" rows="5" cols="50"></textarea>
+            </div>
+        </fieldset>
+
+        <div class="btn-box">
+            <button type="submit">提交表单</button>
+            <button type="reset">重置内容</button>
+        </div>
+    </form>
+</body>
+</html>
